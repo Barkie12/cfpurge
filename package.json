@@ -1,0 +1,31 @@
+{
+  "name": "cfpurge",
+  "version": "1.0.0",
+  "description": "CLI tool to purge specific URLs or entire zones from Cloudflare's cache",
+  "main": "dist/index.js",
+  "bin": {
+    "cfpurge": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "files": ["dist/", "README.md", "LICENSE"],
+  "keywords": ["cloudflare", "cache", "purge", "cdn", "cli"],
+  "author": "Barkie",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
